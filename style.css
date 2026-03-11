@@ -1,0 +1,131 @@
+body{
+    overflow-x: hidden;
+}
+.nav-style{
+    background-color: rgb(244, 88, 88);
+}
+.logo{
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.btn{
+    border-radius: 5px;
+
+    border: 1px white solid;
+}
+.tog{
+  color:white ;
+}
+.btn:hover{
+border: none;
+color:  rgb(244, 88, 88);
+background-color: white;
+}
+.display{
+    height: 600px;
+    width: 2000px;
+}
+
+.card{
+    transition: all 2s;
+}
+.card:hover{
+    background-color: rgb(248, 185, 103);
+    border: 2px rgb(247, 75, 75) solid;
+    transform-origin: 3px;
+}
+.cone{
+    transition: all 3s;
+}
+.cone:hover{
+    transform: scale(1.1);
+}
+.set{
+    position: relative;
+    top: -90px;
+}
+.mean{
+    text-decoration-line: underline;
+    text-decoration-color: rgb(235, 60, 60);
+    text-decoration-thickness: 4px;
+    font-size: 40px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+.plus{
+    background-color: rgb(244, 55, 55);
+    color: white;
+    border-radius: 50%;
+    font-size: 30px;
+    padding: 2px 15px;
+}
+.plus1{
+    position: relative;
+    left: 95px;
+}
+.plus2{
+    position: relative;
+    left: 126px;
+}
+.plus3{
+    position: relative;
+    left: 115px;
+}
+.menu{
+height: 200px;
+width: 200px;
+}
+.btn2{
+    background-color: rgb(247, 54, 54);
+    color: white;
+    cursor: pointer;
+    border-radius: 25px;
+}
+.btn2:hover{
+   color: rgb(248, 5, 5);
+     background-color: white;
+    cursor: pointer;
+    border: 2px rgb(254, 43, 43) solid;
+    
+}
+.site{
+  border: 3px solid rgb(249, 70, 79);
+}
+.btn3{
+   
+      background-color: rgb(255, 252, 252);
+   border-radius: 15px;
+    color: rgb(248, 67, 67);
+    border: 2px rgb(248, 67, 67) solid;
+}
+.btn3:hover{
+    background-color: rgb(248, 67, 67);
+  color: white;
+}
+.set2{
+    position: relative;
+    top: -200px;
+}
+.im{
+  position: relative;
+  left: 780px;
+  top: -260px;
+}
+.bg{
+    z-index: 1;
+    position: relative;
+    height: 600px;
+    top: -200px;
+}
+.display2{
+    z-index: 2;
+    position: relative;
+    top: -700px;
+}
+.foot{
+    background-color: rgb(251, 61, 61);
+    color: white;
+    position: relative;
+}
